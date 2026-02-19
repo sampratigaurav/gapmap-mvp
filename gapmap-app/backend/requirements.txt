@@ -1,9 +1,7 @@
 fastapi
 uvicorn
 google-generativeai
-
-python-multipart
-python-dotenv
 python-multipart
 python-dotenv
 httpx
+PyPDF2
